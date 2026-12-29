@@ -252,7 +252,11 @@
   .cart .roll,.cart .refuse {background:#1b140c99;color:#dac49f;border-color:#826840}
   .cart .reroll-cost {font-style:normal;gap:2px}
   .cart .reroll-cost .penny {font-size:.73em}
-  .cart .door svg {width:.84em;height:auto}
+  .cart .door small {display:block;order:-1;font-size:.8em;line-height:1;color:#dbbf8b;white-space:nowrap}
+  .cart .door .join {display:inline}
+  .cart .door svg {display:none}
+  .cart .door>i {display:block;position:absolute;bottom:1px;left:3%;width:94%;height:3px}
+  @media(max-width:370px){.cart .door{gap:4px}}
   .cart .refuse {grid-column:1 / -1;justify-self:center;width:min(64%,280px)}
   .cart .owned.receiving:before {inset:-3px;border-width:2px}
   body:not([data-device=mouse]) :is(.lot,.owned,.side).focus:not(.examining):after,.owned.receiving:after {
