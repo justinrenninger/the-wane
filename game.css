@@ -18,7 +18,7 @@ body[data-device=pad] .gauge,body[data-device=keys] .gauge{cursor:none}
 #game>*,#loading{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
 #wall{background:center center / cover no-repeat}
 #land{opacity:0;transition:filter .86s ease-in-out}
-body[data-screen=Reveal] #land{filter:grayscale(.57) brightness(.935);transition-duration:.51s}
+body:not(.has-touch)[data-screen=Reveal] #land{filter:grayscale(.57) brightness(.935);transition-duration:.51s}
 #air,#dial{display:block}
 #edge{background:radial-gradient(ellipse at 51% 46%,transparent 37%,#08080628 70%,#0102009c 100%)}
 #grain{background:var(--grain) repeat;opacity:.052;mix-blend-mode:overlay}
@@ -123,6 +123,8 @@ body.paused[data-field=false] #shade{background:#060709c9}
 .control.focus:before,.mapkey.focus:before{content:"";position:absolute;left:7rem;width:6rem;height:6rem;transform:rotate(45deg);background:currentColor}
 .control b{min-width:51rem;text-align:right;font-variant-numeric:tabular-nums}
 .control em{font-size:22rem}
+.move-stick em{display:flex;align-items:center;justify-content:space-between;min-width:4.4em}
+.move-stick .notch{width:.36em;height:.36em;border-width:0 0 .07em .07em;opacity:.82}
 .gauge{pointer-events:auto;cursor:ew-resize;touch-action:none;display:flex;align-items:center;gap:9rem;width:192rem;height:100%;margin-left:auto}
 .gauge i:before{content:"";position:relative;display:block;top:50%;left:var(--v);width:11rem;height:11rem;transform:translate(-50%,-50%) rotate(45deg);background:#3a230f;border:var(--fine) solid #d9c198}
 .control.focus .gauge i:before{background:#721c0e;outline:var(--fine) solid #471b0d}
@@ -398,8 +400,9 @@ body[data-screen=Find] #dial,body[data-screen=Find] #air,.paused .crate-prompt{v
 
 /* The last tally */
 body[data-field=false]:not([data-screen=Tally]) #dial{visibility:hidden}
-body[data-screen=Death] #wall{filter:brightness(.77)}
-body[data-screen=Death] #edge{background:radial-gradient(ellipse at 50% 35%,#b2834828,transparent 41%,#090705a8 73%,#050403e9)}
+body[data-screen=Death] #wall{filter:brightness(.46)}
+body[data-screen=Death] #air{opacity:.52}
+body[data-screen=Death] #edge{background:radial-gradient(ellipse at 50% 45%,#621c131a,#07040396 55%,#040302ee)}
 body[data-screen=Win] #edge{background:radial-gradient(ellipse at 54% 30%,transparent 24%,#24160954 52%,#100b08a8 100%),linear-gradient(transparent 43%,#07060591 86%)}
 .end{position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;animation:arrival 1.16s var(--ease) both;text-align:center;width:1250rem;height:812rem}
 .broadside{width:1230rem;position:relative;isolation:isolate;padding:25rem 26rem 27rem;color:var(--ink);background:var(--chart) center/100% 100% no-repeat;filter:drop-shadow(1rem 10rem 17rem #080601cc)}
@@ -417,7 +420,7 @@ body[data-screen=Win] #edge{background:radial-gradient(ellipse at 54% 30%,transp
 .dead-hand{display:flex;justify-content:center;align-items:center;gap:13rem;margin-top:21rem;--cw:150rem;text-shadow:none;z-index:1}
 .dead-hand:empty{display:none}
 .memento{transform:translateY(calc(var(--n)*var(--n)*3rem)) rotate(calc(var(--n)*3.2deg));transform-origin:center bottom;filter:drop-shadow(0 7rem 9rem #0c0603a8)}
-.perished .memento{filter:grayscale(.36) brightness(.91) drop-shadow(0 7rem 9rem #0c0603a8)}
+.end.perished h2{color:#d23831;font-size:125rem;letter-spacing:.058em;text-shadow:0 2rem 3rem #100302,0 4rem 45rem #8c170d55}
 .end .proceed{margin-top:48rem;min-width:278rem}
 .end .dead-hand:empty+.proceed{margin-top:43rem}
 
@@ -483,7 +486,7 @@ body[data-device=mouse] .step .bind{display:none}
 
 /* Portrait field, with drawing coordinates shared by the HUD and the camera. */
 html,body{overscroll-behavior:none;-webkit-text-size-adjust:100%;-webkit-touch-callout:none;-webkit-user-select:none}
-html{--safe-t:env(safe-area-inset-top,0px);--safe-b:env(safe-area-inset-bottom,0px)}
+html{--safe-l:env(safe-area-inset-left,0px);--safe-t:env(safe-area-inset-top,0px);--safe-b:env(safe-area-inset-bottom,0px)}
 body[data-screen=Reveal] #view .oath button{pointer-events:auto}
 body.has-touch[data-field=true]:not(.paused) #game{touch-action:none}
 body.has-touch .crate-prompt .bind{display:none}
