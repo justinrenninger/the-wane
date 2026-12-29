@@ -2,7 +2,13 @@
 
 **Act I · The Marsh**
 
-Keep the candle alight through three crossings. Cold Breath strikes in every direction. When the bell rings, follow the pale flames to the way out. Stay inside the lit circle for 1.5 seconds. You are safe from attacks while light traces the rim, but the watch keeps running. Stepping out resets the crossing.
+Keep the candle alight through four crossings. Each watch starts at **4:20** before card effects. Cold Breath strikes in every direction. When the bell rings, follow the pale flames to the way out. Stay inside the lit circle for 1.5 seconds. You are safe from attacks while light traces the rim, but the watch keeps running. Stepping out resets the crossing.
+
+## The crossings
+
+The road leads through Salt Reach, Peat Cuttings, Rimewood and Drowned Chapel. Rain, snow and mist shift during a crossing. In the cuttings, watch for the Vesper banking before a dive. In the snowy forest, sidestep the Hart’s charge. In the chapel, move between the Hag’s three shots.
+
+A candle shrine may appear once in a field. If you’re hurt, stay close for 1.5 seconds to regain up to 15 HP. Enemies can still hit you. When the flames go out, the shrine is spent.
 
 ## Play
 
@@ -25,4 +31,4 @@ Dashing into an enemy stops you and costs health outside a lit exit. Each kill e
 
 This repository contains the ready-to-host browser edition. No build step or external asset server is needed. Preserve relative paths and serve `.wasm` as `application/wasm`. The game selects the graphics renderer at startup. Open `?lite` for the lighter Canvas version. The app manifest supports a portrait home screen shortcut. Keep the site available when launching from the shortcut.
 
-[Credits and licensing](NOTICE.txt)
+[Credits and licensing](NOTICE.txt) · [JSL Blackletter by Jeffrey S. Lee](fonts/JBLACK.TXT)

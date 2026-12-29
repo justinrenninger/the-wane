@@ -1,5 +1,5 @@
 Name,Value
-StartTime,436
+StartTime,260
 PortalTime,120
 ChannelTime,1.5
 PortalRadius,152
@@ -35,10 +35,10 @@ SpawnFar,2400
 RecycleAt,3000
 FieldCap,180
 ArenaCap,40
-SpawnEarly,0.6
-SpawnLate,1.4
+SpawnEarly,0.75
+SpawnLate,1.6
 SpawnRush,2
-EliteAt,240
+EliteAt,170
 FodderShare,0.7
 HoundShare,0.15
 CrowShare,0.1
@@ -49,9 +49,9 @@ GroupMin,8
 GroupMax,12
 PackSize,3
 HordeDelay,5
-FirstHound,28
-OpeningShelter,45
-ProcessionAfter,35
+FirstHound,22
+OpeningShelter,28
+ProcessionAfter,24
 ProcessionLead,0.24
 OpeningDistance,157
 OpeningSpacing,36
@@ -90,9 +90,9 @@ ExitBase,12
 ExitPerLevel,3
 BossBase,25
 BossPerLevel,5
-PriceScale,1.5
-FirstReroll,44
-RerollIncrement,26
+PriceScale,0.9
+FirstReroll,26
+RerollIncrement,16
 SellShare,.35
 CommonWeight,55
 UncommonWeight,29

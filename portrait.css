@@ -37,7 +37,7 @@
     box-shadow:inset 0 0 0 3px #15100b,inset 0 0 0 4px #dbb77a9e,0 1px 17px #be91343d
   }
   .lunar,.title .lunar,.pause-list .lunar {width:min(52vw,310px);gap:13px;margin:12px auto 25px}
-  .lunar svg {height:auto;width:55%}
+  .title .lunar.serpent {width:min(80vw,37dvh,410px);margin:.45dvh auto 2dvh}
   body[data-screen=Win] #wall {background-position:79% center}
   body[data-screen=Title] #wall {background-position:76.6% center}
   body[data-screen=Title] #edge {
@@ -45,7 +45,7 @@
   }
   body[data-screen=Title] #view:before {background:none}
   .title {width:100%;justify-content:flex-start;padding:max(calc(var(--pt) + 7px),4.8dvh) 0 calc(var(--pb) + var(--ph)*.082)}
-  .title h1 {font-size:min(23vw,10.6dvh,146px);letter-spacing:.105em}
+  .title h1 {font-size:min(29vw,12.75dvh,164px);letter-spacing:.012em}
   .title .name {padding:4px 0 5px;filter:drop-shadow(0 4px 6px #0008)}
   .title .small {font-size:.238em;width:9em;gap:1em}
   .title .lunar {margin-top:.6dvh}

@@ -1,15 +1,15 @@
 Name,Kind,Rarity,Cost,Damage,Period,Reach,Count,Duration,Power,Secondary,Tag,Pattern,Print,Weight
 Cold Breath,Power,Common,0,8,1.2,250,1,0.46,360,0,frost,0,0,100
-Funeral Bell,Power,Uncommon,215,20,4,400,1,0,150,0,sound,1,1,100
-Grave Hands,Power,Common,150,12,3,1100,3,1,0,0,grave,2,2,100
-Candle Wake,Power,Common,195,4,0.5,84,1,2,0.14,0,flame,3,3,100
-Psalm,Power,Common,215,15,1.5,1450,1,0,3,625,holy,4,4,100
-Hollow Choir,Power,Rare,245,6,0,200,3,0,2.6,58,sound,5,5,100
-Winding Sheet,Modifier,Uncommon,225,0,0,0,0,0,1.25,0,all,6,6,100
-Second Coffin,Modifier,Rare,275,0,0,0,0,0,1,0,all,7,7,100
-Rimefrost,Modifier,Common,205,0,0,0,0,2,0.4,0,frost,8,8,100
-Requiem,Modifier,Uncommon,230,0,0,0,0,0,1.5,1.2,sound,9,9,100
-Lodestone,Relic,Common,150,0,0,0,0,0,2,0,none,10,10,100
-Lamb’s Blood,Relic,Uncommon,215,0,0,0,0,0,40,0,none,11,11,100
-Last Breath,Rite,Uncommon,240,0,0,0,0,0,30,0,none,12,12,100
-Pale Compass,Rite,Rare,295,0,0,0,0,0,800,0,none,13,13,100
+Funeral Bell,Power,Uncommon,130,20,4,400,1,0,150,0,sound,1,1,100
+Grave Hands,Power,Common,90,12,3,1100,3,1,0,0,grave,2,2,100
+Candle Wake,Power,Common,115,4,0.5,84,1,2,0.14,0,flame,3,3,100
+Psalm,Power,Common,130,15,1.5,1450,1,0,3,625,holy,4,4,100
+Hollow Choir,Power,Rare,145,6,0,200,3,0,2.6,58,sound,5,5,100
+Winding Sheet,Modifier,Uncommon,135,0,0,0,0,0,1.25,0,all,6,6,100
+Second Coffin,Modifier,Rare,165,0,0,0,0,0,1,0,all,7,7,100
+Rimefrost,Modifier,Common,125,0,0,0,0,2,0.4,0,frost,8,8,100
+Requiem,Modifier,Uncommon,140,0,0,0,0,0,1.5,1.2,sound,9,9,100
+Lodestone,Relic,Common,90,0,0,0,0,0,2,0,none,10,10,100
+Lamb’s Blood,Relic,Uncommon,130,0,0,0,0,0,40,0,none,11,11,100
+Last Breath,Rite,Uncommon,145,0,0,0,0,0,30,0,none,12,12,100
+Pale Compass,Rite,Rare,175,0,0,0,0,0,800,0,none,13,13,100

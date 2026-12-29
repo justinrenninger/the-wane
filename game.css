@@ -69,7 +69,9 @@ body[data-screen=Title] #edge,body[data-screen=Win] #edge{background:radial-grad
 .title .small:after{margin-left:-.39em}
 .title .name{background:linear-gradient(178deg,#fffbe9c9 0%,#e3e1d8de 54%,#adad9dd4 100%),var(--grain) 50%/216rem;-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 6rem 9rem #0008);text-shadow:none;padding:5rem 0 6rem}
 .lunar{width:310rem;display:flex;align-items:center;color:#c3ae83;justify-content:center;gap:16rem;margin:29rem auto 68rem;animation:fade 1.7s .2s both}
-.lunar svg{height:32rem;width:177rem;flex-shrink:0;overflow:visible}
+.lunar img{display:block;width:100%;height:auto;filter:drop-shadow(0 1px 3px #000)}
+.title .lunar.serpent{width:485rem;margin:4rem auto 32rem}
+.luminary[src]{filter:brightness(.42) sepia(.8)}
 .title nav{display:flex;flex-direction:column;align-items:center;gap:4rem;animation:arrival 1s .33s both}
 .title .menu-entry{font-size:33rem;letter-spacing:.065em;text-shadow:0 2rem 10rem #000;color:#d5cfbf;height:54rem}
 .title .menu-entry.focus{color:#fff1c6;text-shadow:0 0 16rem #ffce7f80,0 4rem 10rem black}
@@ -458,7 +460,8 @@ body[data-device=mouse] .step .bind{display:none}
 .ask p em{display:inline-block;margin-top:14rem;font-size:23rem;color:#5e3f1f}
 
 /* Display type follows the printed notices. Preserve ordinary roman text for controls. */
-.title h1{font:560 154rem/.94 Book,serif;letter-spacing:.111em}
+.title h1{font:400 187rem/.96 'JSL Blackletter',Book,serif;letter-spacing:.012em;margin-right:0}
+.title h1 .name{padding:.07em .09em .1em;margin-bottom:-.17em}
 .title .small{font:italic 510 38rem/1 Book;letter-spacing:.21em;margin:0 .21em -2rem 0}
 .title .name{background-image:linear-gradient(176deg,#fff6e2ee,#e3d7b9de 55%,#a28d68e0),var(--grain)}
 .title .lunar{margin-top:17rem;margin-bottom:58rem}
@@ -501,4 +504,10 @@ body.has-touch .crate-prompt{min-height:46px;font-size:20px;padding:10px 19px;wh
  .crate-prompt{top:min(64%,calc(100% - 175px - var(--safe-b)));min-height:46px;font-size:19px;padding:10px 19px;white-space:nowrap}
  .crate-prompt .bind{font-size:15px;min-width:26px;height:26px}
  #loading div{font-size:18px;max-width:87vw}#loading button{font-size:20px;min-height:46px}
+}
+
+/* Reserve the woodcut letterforms for the title, crossings and endings. */
+.screen.passage h2,.end.perished h2,.end.survived h2 {
+  font-family:'JSL Blackletter',Book,serif;font-variant-caps:normal;
+  font-weight:400;font-variation-settings:normal;letter-spacing:.012em;text-transform:none;
 }
