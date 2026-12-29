@@ -27,6 +27,8 @@ body:not(.has-touch)[data-screen=Reveal] #land{filter:grayscale(.57) brightness(
 #shade{pointer-events:auto;background:radial-gradient(ellipse,#0a090757,#070604c7 75%);animation:fade .24s both}
 #game #note{inset:auto 0 4%;height:auto;text-align:center;font-size:24rem;z-index:20;color:#f8e7bf;text-shadow:0 2rem 5rem black,0 2rem 20rem black;opacity:0;transition:opacity .36s}
 #note span{display:inline-block;padding:10rem 100rem;background:linear-gradient(90deg,transparent,#100d0bed 22%,#100d0bed 78%,transparent)}
+#glare{background:white;opacity:0;z-index:22}
+body:is(.paused,[data-field=false],[data-screen=Find]) #glare{visibility:hidden}
 #blink{background:#070706;opacity:0;z-index:30}
 #loading{background:#0b0a09;display:grid;place-items:center;opacity:0;transition:opacity 1.1s;z-index:50}
 #loading i,.moon{display:inline-block;width:46rem;height:46rem;border-radius:50%;box-shadow:inset -9rem -2rem #dbd6c1}

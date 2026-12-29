@@ -2,7 +2,7 @@
 
 **Act I · The Marsh**
 
-Keep the candle alight through three crossings. Cold Breath strikes in every direction. When the bell rings, follow the pale flames to the way out.
+Keep the candle alight through three crossings. Cold Breath strikes in every direction. When the bell rings, follow the pale flames to the way out. Stay inside the lit circle for 1.5 seconds. You are safe from attacks while light traces the rim, but the watch keeps running. Stepping out resets the crossing.
 
 ## Play
 
@@ -19,7 +19,7 @@ Serve this directory as a static site over HTTPS. The game starts at `index.html
 | Buy | Tap or drag into your hand | Click or drag into your hand |
 | Pause | Tap the top right button | Esc or click pause |
 
-A dash stops on contact with an enemy and costs health. Each kill earns one to four pennies. Choose **Pause Run** and wait for **Resume** before closing. Continue in the same browser at the same address. A resumed run uses the save slot, so choose Pause Run again when you leave.
+Dashing into an enemy stops you and costs health outside a lit exit. Each kill earns one to four pennies. Choose **Pause Run** and wait for **Resume** before closing. Continue in the same browser at the same address. A resumed run uses the save slot, so choose Pause Run again when you leave.
 
 ## Hosting
 
