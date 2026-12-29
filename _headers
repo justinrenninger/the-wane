@@ -1,0 +1,18 @@
+/*
+  Cross-Origin-Opener-Policy: same-origin
+  Cross-Origin-Embedder-Policy: require-corp
+  Cross-Origin-Resource-Policy: same-origin
+  Cache-Control: no-cache
+  X-Content-Type-Options: nosniff
+
+/*.wasm
+  Content-Type: application/wasm
+
+/*.js
+  Content-Type: text/javascript
+
+/sound/*.ogg
+  Content-Type: audio/ogg
+
+/art/*.cast
+  Content-Type: application/octet-stream

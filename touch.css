@@ -1,0 +1,98 @@
+/* Worn brass rims and a pearl thumb against the dark marsh. */
+#touch {
+  z-index:15;
+  --safe-b:env(safe-area-inset-bottom,0px);
+  --safe-r:env(safe-area-inset-right,0px);
+  --safe-l:env(safe-area-inset-left,0px);
+  --safe-t:env(safe-area-inset-top,0px);
+  --stick-size:clamp(94px,28vw,126px);
+  --dash-size:clamp(72px,20vw,90px);
+  color:#e3d5b5;
+  text-shadow:0 1px 4px #080908,0 1px 2px #080908;
+}
+body:is(.paused,.repairing,.error,[data-screen=Dying]) #touch,
+#game:has(> #shade:not([hidden])) #touch {display:none}
+#touch > * {
+  position:absolute;
+  display:block;
+  pointer-events:auto;
+  touch-action:none;
+  -webkit-touch-callout:none;
+  -webkit-user-select:none;
+  user-select:none;
+  aspect-ratio:1;
+  border-radius:50%;
+  isolation:isolate;
+  background:radial-gradient(closest-side,#0c100f94 0%,#0c100f99 66%,#080c0aaa 87%,#09090800 100%);
+  filter:drop-shadow(0 1px 3px #040503bb);
+}
+#touch > * > * {pointer-events:none}
+#touch > *:before {
+  content:"";
+  position:absolute;
+  inset:5%;
+  border-radius:50%;
+  background:var(--grain) repeat;
+  background-size:180px;
+  opacity:.14;
+  z-index:-1;
+}
+#touch svg {width:100%;height:100%;overflow:visible}
+#touch button:active svg {transform:scale(.93);color:#ffedbc}
+#touch button:focus-visible {outline:2px solid #e1c790;outline-offset:2px}
+#touch .touch-word {
+  position:absolute;
+  color:#f4e7c9;
+  width:100%;
+  left:0;
+  text-align:center;
+  font:500 clamp(15px,4vw,18px)/1 'Book',Georgia,serif;
+  letter-spacing:.045em;
+}
+#touch-stick {
+  bottom:calc(16px + var(--safe-b));
+  left:calc(16px + var(--safe-l));
+  width:var(--stick-size);
+  color:#ded8bfb3;
+}
+#touch-stick .thumb {
+  position:absolute;
+  inset:33%;
+  border-radius:50%;
+  background:
+    radial-gradient(ellipse at 63% 38%,#1a2222ee 0%,#1a2222ed 37%,transparent 40%),
+    radial-gradient(circle at 42% 47%,#f5f3d7 34%,#d2e3d7 52%,#b1d2cc33 57%,#172422 62%);
+  box-shadow:0 0 0 1px #f0e4bb99,0 0 0 3px #0d12117a,0 0 14px #b6dbd346;
+  transition:transform .14s var(--ease);
+}
+#touch-stick.held {color:#fff6dd}
+#touch-stick.held .thumb {
+  transition:none;
+  box-shadow:0 0 0 1px #f6eddb,0 0 0 3px #c9e4df54,0 0 19px #d2fae9a1;
+}
+#touch-stick .touch-word {top:68%;font-style:italic;letter-spacing:.01em;transition:opacity .25s}
+#touch-stick:is(.held,.learned) .touch-word {opacity:0}
+#touch-dash {
+  bottom:calc(28px + var(--safe-b));
+  right:calc(20px + var(--safe-r));
+  width:var(--dash-size);
+  color:#dcbd85;
+}
+#touch-dash .gust {color:#f2eede}
+#touch-dash .touch-word {top:55%}
+#touch-dash .recharge {stroke:#efd49a}
+#touch-dash[aria-disabled=true] {color:#ab9983}
+#touch-dash[aria-disabled=true] :is(.touch-word,.gust) {opacity:.56}
+#touch-dash.beckon svg {color:#fff3d2;filter:drop-shadow(0 0 6px #ffe4a286)}
+#touch-pause {
+  top:calc(12px + var(--safe-t));
+  right:calc(12px + var(--safe-r));
+  width:48px;
+  color:#ebdfc5;
+}
+@media (orientation:landscape) and (max-height:540px){
+  #touch {--stick-size:clamp(88px,26vh,106px);--dash-size:clamp(68px,21vh,82px)}
+}
+@media (prefers-reduced-motion:reduce){
+  #touch-stick .thumb,#touch-stick .touch-word {transition:none}
+}

@@ -1,0 +1,208 @@
+Name,Level,Shape,X,Y,Radius,Angle,Length
+Salt Reach,1,bank,0,0,5540,0,0
+Crossing,1,start,0,120,0,0,0
+Towpath,1,portal,-796,-2073,0,0,0
+East,1,portal,2008,-776,0,0,0
+Punt,1,portal,796,2073,0,0,0
+Grove,1,portal,-2073,796,0,0,0
+Lantern pool,1,portal,75,-135,0,0,0
+North levee,1,fence,520,-810,40,25,538
+Graves,1,grave,-510,341,63,-9,0
+Black willow,1,tree,-840,-571,84,0,0
+Way cross,1,cross,580,-256,52,10,0
+Broken boat,1,boat,940,655,86,51,415
+Sunken cairn,1,rock,-1580,803,152,0,0
+Shale,1,rock,-1355,-1170,150,0,0
+Old bell,1,arch,1520,-1270,80,-20,310
+Stakes,1,fence,-556,1305,31,-14,480
+Willow,1,tree,471,2040,95,0,0
+Pool,1,water,-772,-102,334,12,570
+Reeds,1,water,1317,542,410,-12,715
+Silt,1,water,-1735,-1400,341,65,930
+Bend,1,water,-270,1730,312,-35,1120
+Island,1,tree,1816,872,90,0,0
+Peat Cuttings,2,bank,0,0,5700,0,0
+Cutters’ quay,2,start,-320,350,0,0,0
+Wharf,2,portal,649,-2123,0,0,0
+Toll,2,portal,2123,649,0,0,0
+Ferry,2,portal,-649,2123,0,0,0
+Ship,2,portal,-2123,-649,0,0,0
+Turf path,2,portal,-132,65,0,0,0
+Bend,2,water,-441,-750,300,36,2312
+Cut,2,water,680,784,395,35,1962
+Spur,2,water,1686,-1050,265,120,873
+Cut end,2,water,-1834,443,279,120,755
+Turf drying rack,2,fence,-51,-240,35,35,650
+Tithe barge,2,boat,865,420,100,34,434
+Turf stack,2,rock,1078,-600,118,44,0
+Kiln rack,2,fence,-1155,282,38,35,444
+Watch lantern,2,cross,-880,868,62,0,0
+Wrecked lighter,2,boat,-1042,-1367,91,28,400
+East derrick,2,tree,530,-1240,71,0,0
+Turf hoist,2,tree,-1809,-255,101,0,0
+Wharf derrick,2,tree,1510,1281,90,0,0
+Treadwheel,2,arch,-205,1205,62,-54,354
+Drying peat,2,rock,91,1760,127,0,0
+Drowned Chapel,3,bank,0,0,5800,0,0
+Grange,3,start,100,608,0,0,0
+Chapel,3,portal,192,-2192,0,0,0
+Communion,3,portal,2192,192,0,0,0
+Gallows,3,portal,-307,2192,0,0,0
+Vestments,3,portal,-2192,-192,0,0,0
+Chancel,3,portal,0,0,0,0,0
+Apse,3,arch,-12,-1140,92,0,515
+Ruin,3,wall,-573,-709,83,90,676
+Ruin east,3,wall,596,-663,78,90,612
+Cairn,3,rock,532,-19,119,0,0
+Altar,3,cross,-140,-710,60,0,0
+Pillar,3,grave,-534,85,72,0,0
+Pillar two,3,grave,488,1140,68,0,0
+Pillar three,3,grave,-504,1198,63,0,0
+Pillar four,3,grave,-692,546,54,0,0
+Gates,3,fence,-1285,-1038,40,45,527
+Witch tree,3,tree,1460,-995,97,0,0
+Gibbet,3,cross,-1750,550,61,-20,0
+Cairn two,3,rock,1670,681,125,0,0
+Ditch,3,water,-1326,-56,353,85,1726
+Rain,3,water,1190,101,470,110,2020
+Canal,3,water,5,1981,285,0,1170
+Belfry,3,arch,55,1662,70,0,275
+Salt cut,2,elite,920,-1440,70,35,577
+Crow gallows,2,elite,-745,1470,69,35,445
+West brook,1,water,-3100,-892,275,81,2378
+West bend,1,water,-3330,1776,370,126,2177
+Shallows,1,water,-1020,3481,330,32,2430
+Salt pan,1,water,2786,2927,540,152,1850
+High tide,1,water,4091,678,459,57,1995
+Overflow,1,water,2754,-1842,339,103,2480
+Knotted stream,1,water,1101,-3820,359,25,2430
+Standing water,1,water,-1962,-3424,384,123,1734
+North gate,1,arch,-656,-4380,72,9,385
+Gatekeeper,1,grave,-1160,-4231,71,-28,0
+Far willow,1,tree,790,-4800,88,0,0
+Split rail,1,fence,678,-3099,33,19,691
+North stones,1,rock,1970,-3975,140,0,0
+Drowned willow,1,tree,2398,-3310,89,-19,0
+Gunwale,1,boat,3490,-2860,81,-40,421
+Ridge,1,rock,4150,-2130,163,29,0
+Salt cross,1,cross,3655,-1285,49,17,0
+East graves,1,grave,2773,-758,62,-27,0
+Mud pier,1,fence,4610,-220,41,78,644
+Mourning willow,1,tree,3190,380,97,20,0
+Prawn skiff,1,boat,4380,1703,82,58,421
+High water cross,1,cross,2768,1442,43,15,0
+West point,1,rock,3838,2696,154,0,0
+Black barrow,1,grave,2970,3517,68,-7,0
+Drift,1,tree,1644,2986,87,6,0
+Crumbling bridge,1,arch,1880,4081,75,-17,358
+Coppice,1,tree,623,4620,86,0,0
+Bankside rock,1,rock,58,3513,132,0,0
+South marker,1,cross,-556,4543,54,18,0
+Flooded boat,1,boat,-1260,3143,87,29,395
+South bank,1,fence,-1721,4309,34,23,647
+Pilgrim,1,grave,-2485,3421,55,-16,0
+Nightingale,1,tree,-2333,2396,95,0,0
+Silted stones,1,rock,-3648,3014,184,24,0
+Walled plot,1,wall,-3930,1857,68,122,468
+Old sentinel,1,cross,-4716,1341,46,-8,0
+Leaning willow,1,tree,-3000,944,86,-6,0
+Salt spire,1,rock,-4079,88,126,0,0
+Punt hull,1,boat,-3235,-616,83,77,409
+High grove,1,tree,-4774,-1047,81,0,0
+Miller’s fence,1,fence,-3809,-2104,36,21,580
+The wake,1,cross,-2931,-1776,61,-7,0
+Torn arch,1,arch,-3289,-3285,79,-38,460
+Pool willow,1,tree,-2205,-2663,85,0,0
+Black stone,1,rock,-2114,-4239,147,0,0
+Morning levee,1,fence,-1076,-2991,37,-16,488
+High cut,2,water,2285,-2518,322,35,3824
+High basin,2,water,-1059,-3871,285,35,3120
+North sluice,2,water,434,-3217,246,125,2120
+Shore trench,2,water,4030,318,229,125,2790
+Stump canal,2,water,3177,2544,346,35,2469
+Lower field,2,water,-734,3110,369,35,4224
+Winch basin,2,water,-2790,1270,273,125,2290
+Turnwater,2,water,-3570,-949,331,35,2517
+Midden,2,water,-3591,-2645,308,125,1995
+North turf,2,rock,66,-4832,117,35,0
+Drying shed,2,fence,1027,-4017,45,35,660
+The treadle,2,arch,2176,-3644,76,35,398
+Barge crane,2,tree,1380,-2670,83,-10,0
+Reed lighter,2,boat,2617,-2338,83,35,422
+Thirteen stacks,2,rock,3561,-3205,108,35,0
+Tallow stand,2,cross,4108,-2389,65,35,0
+Long rack,2,fence,3309,-1381,41,35,711
+Jetty crane,2,tree,4592,-1096,87,46,0
+Smouldering peat,2,rock,2904,-375,133,35,0
+Empty barge,2,boat,3990,27,84,125,423
+Towpath lantern,2,cross,4920,695,52,125,0
+East wheel,2,arch,3418,1067,75,125,459
+East stacks,2,rock,4554,1793,128,35,0
+Timber battens,2,fence,2491,1968,39,35,620
+Stern,2,boat,3634,2777,89,35,432
+Transit hoist,2,tree,2414,3749,83,18,0
+Kiln stack,2,rock,1773,2840,157,35,0
+South wheel,2,arch,1041,4303,80,35,395
+Slats,2,fence,160,2967,36,35,644
+South flame,2,cross,-73,4904,55,0,0
+Ferryboat,2,boat,-908,2934,91,35,438
+Shot hoist,2,tree,-1221,4206,82,10,0
+Spoil heap,2,rock,-2256,3504,148,35,0
+Sedge rack,2,fence,-3148,2869,40,125,711
+Levee lantern,2,cross,-2246,2120,51,10,0
+West wheel,2,arch,-4301,1994,78,35,410
+Barge,2,boat,-3011,1087,80,125,415
+Drain,2,rock,-4471,463,133,35,0
+West lookout,2,tree,-3484,-342,91,-113,0
+Weighing rack,2,fence,-4632,-1131,35,35,630
+Dredger,2,boat,-3368,-2211,83,125,412
+West turf,2,rock,-2478,-1717,123,35,0
+West yard,2,arch,-2084,-2963,79,35,440
+Lantern by the pull,2,cross,-3157,-3715,51,12,0
+Cutter’s rack,2,fence,-1329,-4241,37,35,608
+Passing crane,2,tree,-648,-2626,80,150,0
+North moat,3,water,417,-2790,241,-2,3894
+Sluice,3,water,2604,-1958,283,90,2175
+Cloister pool,3,water,3072,1128,417,78,2156
+South font,3,water,1411,3644,390,-3,2419
+Graves flooded,3,water,-2392,3221,288,-12,2439
+Chapel pond,3,water,-3028,490,438,92,2155
+West conduit,3,water,-3280,-2180,277,2,2067
+North end,3,arch,0,-4437,89,0,582
+Transept west,3,wall,-1113,-3728,71,90,761
+Transept east,3,wall,1081,-3681,75,90,731
+Saint,3,cross,282,-3545,53,0,0
+Pulpit,3,grave,-618,-2395,62,9,0
+Aisle,3,grave,726,-2325,63,-10,0
+Bone orchard,3,tree,2085,-3843,90,5,0
+Rubble,3,rock,3058,-3340,157,0,0
+East window,3,arch,3633,-2398,72,0,423
+Ambulatory,3,wall,3620,-1265,80,89,721
+Lost bell,3,cross,2449,-1143,62,0,0
+Elder,3,tree,4937,-874,86,-19,0
+Pillar five,3,grave,4146,-125,68,3,0
+Basin edge,3,wall,2873,207,74,0,577
+Pillar six,3,grave,4088,1230,66,-16,0
+Preacher,3,cross,4847,1719,54,7,0
+The stair,3,rock,3555,2570,173,0,0
+South vault,3,arch,2749,3380,75,0,478
+Choir buttress,3,wall,1739,2736,80,90,703
+Tithe tree,3,tree,2029,4422,88,16,0
+Pilgrimage,3,grave,739,4063,61,0,0
+West transept,3,grave,-728,4102,67,0,0
+Remains,3,wall,-76,4904,74,0,768
+Font,3,rock,-85,2994,147,0,0
+South door,3,arch,-1603,2938,88,0,530
+Narthex,3,wall,-3024,3641,73,-12,646
+Riven willow,3,tree,-3807,2690,79,35,0
+Tablet,3,grave,-2475,1703,64,-13,0
+West cloister,3,arch,-3872,1236,85,86,467
+Transept door,3,wall,-4544,323,82,90,639
+The broken tomb,3,rock,-3164,-521,136,8,0
+West carve,3,cross,-4396,-658,64,-16,0
+Sally port,3,wall,-2682,-1690,72,0,633
+Quiet window,3,arch,-3805,-2341,81,21,436
+Clouded nook,3,grave,-2590,-2896,62,0,0
+Gargoyle,3,rock,-2906,-3722,141,0,0
+Weeping tree,3,tree,-1763,-3981,83,0,0
+Grange gate,3,fence,-1194,-2134,39,60,470
